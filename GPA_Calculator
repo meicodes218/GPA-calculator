@@ -1,0 +1,55 @@
+#include <iostream>
+#include <string>
+
+using namespace std; 
+int main() {
+  string letterGrade; 
+  int numberGrade, numClasses; 
+  double gpa, totalGradePoints = 0.0; 
+
+  cout << "Welcome to GPA calculator!" << endl; 
+
+  cout << "Enter how many classes you are taking:" << endl; 
+  cin >> numClasses; 
+
+  for (int i = 1; i <= numClasses; i++) {
+    cout << "Enter your letter grade (A, B, C, D, F) for class number " << i << ": " << endl;  
+    cin >> letterGrade;
+    if (letterGrade == "A"){
+      numberGrade = 4; 
+    }
+    else if (letterGrade == "B") {
+      numberGrade = 3; 
+    }
+    else if (letterGrade == "C") {
+      numberGrade = 2; 
+    }
+    else if (letterGrade == "D") {
+      numberGrade = 1; 
+    }
+    else {
+      numberGrade = 0; 
+    }
+    totalGradePoints += numberGrade; 
+    }
+  gpa = totalGradePoints / numClasses; 
+  //cout << "Your GPA is: " << gpa << endl;
+
+  if (gpa >= 3.5 && gpa <= 4.0){
+    cout << "Your GPA is: " << gpa << "! Great job! "; 
+  }
+  else if (gpa >= 3.0 && gpa <= 3.5){
+    cout << "Your GPA is: " << gpa << "! Great standing! "; 
+  }
+  else if (gpa >= 2.5 && gpa <= 3.0){
+    cout << "Your GPA is: " << gpa << "! Not bad! "; 
+  }
+  else if (gpa >= 2.0 && gpa <= 2.5){
+    cout << "Your GPA is: " << gpa << "! Just need a little bit more studying! "; 
+  }
+  else if (gpa < 2.0){
+    cout << "Your GPA is: " << gpa << "! Your potential awaits! "; 
+  }
+
+  }
+  
